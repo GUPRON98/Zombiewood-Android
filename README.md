@@ -1,21 +1,12 @@
-# 🧟 Zombiewood Android (J2ME Port)
+# Zombiewood — Android
 
-Native Android port of **Gameloft Zombiewood** (`GloftZOMM` v1.3.1, 480x800 Samsung S8000) with custom J2ME compatibility layer, fullscreen landscape rendering, direct touch mapping, and built-in Cheat Engine.
+Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-## ✨ Fitur
-- **Fullscreen Landscape Rendering** (`480x800` diputar `-90°` menjadi `800x480`, mendukung mode Stretch & Aspek Asli)
-- **Direct Touch Mapping** + Virtual Softkey/OK dialog
-- **In-Game Cheat Menu (`⚡ CHEAT`)**:
-  - 💰 Tambah Cash +99.999
-  - 🧟 Tambah Zombucks +9.999
-  - ❤️ Pulihkan Darah Full (100%)
-  - 🛡️ God Mode / Darah 9.999
-  - 🔫 Isi Peluru Penuh (999)
-  - 🎬 Buka Semua Film & Level
-- **RAM Asset Caching** via `ResourceLoader` untuk loading cepat dan bebas lag
+**[Unduh Zombiewood.apk dari GitHub Releases](../../releases/latest)** · Android 5.0 ke atas
 
-## 🛠️ Build
-```bash
-./build_apk.sh
-```
-APK hasil build akan tersimpan di `Zombiewood.apk` (dan `/sdcard/ai/Zombiewood.apk`).
+## Instalasi dan cara pakai
+
+1. Buka **Releases**, lalu unduh **Zombiewood.apk** dari bagian **Assets**.
+2. Buka APK dan ikuti petunjuk pemasangan Android.
+
+Ini adalah port komunitas.
